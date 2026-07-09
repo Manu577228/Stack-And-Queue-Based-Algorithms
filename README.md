@@ -1,4 +1,4 @@
-# 🚀 Stack & Queue Based Algorithms  
+# 🚀 Stack & Queue Based Algorithms !
 
 Welcome to the **Stack and Queue Algorithms** repository! 🎯  
 This repo contains efficient implementations of classical and modern problems solved using **Monotonic Stack, Monotonic Queue, Expression Evaluation, and Stock Span Algorithms** in both **Java** and **Python**.  
